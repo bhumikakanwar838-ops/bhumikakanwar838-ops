@@ -6,7 +6,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 About me
 
 I'm a Python programming student with a keen interest in building programming skills and understanding software concepts. I enjoy logical problem-solving, learn best by building practical projects, and I'm eager to gain industry exposure and grow as a Python developer.
 
